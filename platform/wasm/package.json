@@ -1,0 +1,37 @@
+{
+  "name": "mupdf",
+  "version": "2.0.0",
+  "description": "MuPDF.js",
+  "author": "Artifex Software, Inc.",
+  "license": "AGPL-3.0-or-later",
+  "keywords": [
+    "mupdf",
+    "pdf",
+    "wasm"
+  ],
+  "homepage": "https://mupdf.readthedocs.io/en/latest/",
+  "repository": {
+    "type": "git",
+    "url": "https://cgit.ghostscript.com/cgi-bin/cgit.cgi/mupdf.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/mupdf.d.ts",
+      "default": "./dist/mupdf.js"
+    }
+  },
+  "files": [
+    "dist/mupdf-wasm.js",
+    "dist/mupdf-wasm.wasm",
+    "dist/mupdf.d.ts",
+    "dist/mupdf.js"
+  ],
+  "scripts": {
+    "prepare": "bash build.sh"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest"
+  }
+}
