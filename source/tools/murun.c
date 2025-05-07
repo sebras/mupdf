@@ -6250,7 +6250,7 @@ static void ffi_StructuredText_asText(js_State *J)
 {
 	fz_context *ctx = js_getcontext(J);
 	fz_stext_page *page = js_touserdata(J, 0, "fz_stext_page");
-	int wrap = js_toboolean(J, 1);
+	int unwrap = js_toboolean(J, 1);
 	const char *data = NULL;
 	fz_buffer *buf = NULL;
 	fz_output *out = NULL;
@@ -6260,7 +6260,7 @@ static void ffi_StructuredText_asText(js_State *J)
 
 	fz_try(ctx)
 	{
-		buf = fz_new_buffer_from_stext_page(ctx, page, wrap);
+		buf = fz_new_buffer_from_stext_page(ctx, page, unwrap);
 		data = fz_string_from_buffer(ctx, buf);
 	}
 	fz_always(ctx)
