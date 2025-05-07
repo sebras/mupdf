@@ -325,7 +325,7 @@ static const char *get_node_text(fz_context *ctx, fz_html_flow *node)
 	else if (node->type == FLOW_SPACE)
 		return " ";
 	else if (node->type == FLOW_SHYPHEN)
-		return "-";
+		return "\xc2\xad";
 	else
 		return "";
 }
