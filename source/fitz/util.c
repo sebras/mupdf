@@ -486,48 +486,16 @@ fz_search_chapter_page_number_cb(fz_context *ctx, fz_document *doc, int chapter,
 }
 
 fz_buffer *
-fz_new_buffer_from_stext_page(fz_context *ctx, fz_stext_page *page)
-{
-	fz_stext_block *block;
-	fz_stext_line *line;
-	fz_stext_char *ch;
-	fz_buffer *buf;
-
-	buf = fz_new_buffer(ctx, 256);
-	fz_try(ctx)
-	{
-		for (block = page->first_block; block; block = block->next)
-		{
-			if (block->type == FZ_STEXT_BLOCK_TEXT)
-			{
-				for (line = block->u.t.first_line; line; line = line->next)
-				{
-					for (ch = line->first_char; ch; ch = ch->next)
-						fz_append_rune(ctx, buf, ch->c);
-					fz_append_byte(ctx, buf, '\n');
-				}
-				fz_append_byte(ctx, buf, '\n');
-			}
-		}
-	}
-	fz_catch(ctx)
-	{
-		fz_drop_buffer(ctx, buf);
-		fz_rethrow(ctx);
-	}
-
-	return buf;
-}
-
-fz_buffer *
 fz_new_buffer_from_display_list(fz_context *ctx, fz_display_list *list, const fz_stext_options *options)
 {
 	fz_stext_page *text;
 	fz_buffer *buf = NULL;
 
+	int wrap = !!(options->flags & (FZ_STEXT_DEHYPHENATE | FZ_STEXT_DEHYPHENATE_SOFT));
+
 	text = fz_new_stext_page_from_display_list(ctx, list, options);
 	fz_try(ctx)
-		buf = fz_new_buffer_from_stext_page(ctx, text);
+		buf = fz_new_buffer_from_stext_page(ctx, text, wrap);
 	fz_always(ctx)
 		fz_drop_stext_page(ctx, text);
 	fz_catch(ctx)
@@ -541,9 +509,11 @@ fz_new_buffer_from_page(fz_context *ctx, fz_page *page, const fz_stext_options *
 	fz_stext_page *text;
 	fz_buffer *buf = NULL;
 
+	int wrap = !!(options->flags & (FZ_STEXT_DEHYPHENATE | FZ_STEXT_DEHYPHENATE_SOFT));
+
 	text = fz_new_stext_page_from_page(ctx, page, options);
 	fz_try(ctx)
-		buf = fz_new_buffer_from_stext_page(ctx, text);
+		buf = fz_new_buffer_from_stext_page(ctx, text, wrap);
 	fz_always(ctx)
 		fz_drop_stext_page(ctx, text);
 	fz_catch(ctx)

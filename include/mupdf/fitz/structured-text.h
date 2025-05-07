@@ -537,7 +537,7 @@ void fz_print_stext_page_as_json(fz_context *ctx, fz_output *out, fz_stext_page 
 /**
 	Output structured text to a file in plain-text UTF-8 format.
 */
-void fz_print_stext_page_as_text(fz_context *ctx, fz_output *out, fz_stext_page *page);
+void fz_print_stext_page_as_text(fz_context *ctx, fz_output *out, fz_stext_page *page, int unwrap);
 
 /**
 	Search for occurrence of 'needle' in text page.

@@ -667,7 +667,7 @@ fz_search_stext_page_cb(fz_context *ctx, fz_stext_page *page, const char *needle
 	hits.cb = cb;
 	hits.opaque = opaque;
 
-	buffer = fz_new_buffer_from_stext_page(ctx, page);
+	buffer = fz_new_buffer_from_stext_page(ctx, page, 1);
 	fz_try(ctx)
 	{
 		haystack = fz_string_from_buffer(ctx, buffer);

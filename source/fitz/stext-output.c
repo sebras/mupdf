@@ -1143,14 +1143,11 @@ fz_print_stext_page_as_json(fz_context *ctx, fz_output *out, fz_stext_page *page
 /* Plain text */
 
 static void
-do_as_text(fz_context *ctx, fz_output *out, fz_stext_block *first_block)
+write_stext_as_text(fz_context *ctx, fz_output *out, fz_stext_block *first_block, int unwrap)
 {
 	fz_stext_block *block;
 	fz_stext_line *line;
 	fz_stext_char *ch;
-	char utf[10];
-	int i, n;
-
 	for (block = first_block; block; block = block->next)
 	{
 		switch (block->type)
@@ -1159,27 +1156,65 @@ do_as_text(fz_context *ctx, fz_output *out, fz_stext_block *first_block)
 			for (line = block->u.t.first_line; line; line = line->next)
 			{
 				for (ch = line->first_char; ch; ch = ch->next)
-				{
-					n = fz_runetochar(utf, ch->c);
-					for (i = 0; i < n; i++)
-						fz_write_byte(ctx, out, utf[i]);
-				}
-				fz_write_string(ctx, out, "\n");
+					fz_write_rune(ctx, out, ch->c);
+				fz_write_byte(ctx, out, line->next ? unwrap : '\n');
 			}
-			fz_write_string(ctx, out, "\n");
+			fz_write_byte(ctx, out, '\n');
 			break;
 		case FZ_STEXT_BLOCK_STRUCT:
 			if (block->u.s.down != NULL)
-				do_as_text(ctx, out, block->u.s.down->first_block);
+				write_stext_as_text(ctx, out, block->u.s.down->first_block, unwrap);
 			break;
 		}
 	}
 }
 
-void
-fz_print_stext_page_as_text(fz_context *ctx, fz_output *out, fz_stext_page *page)
+static void
+append_stext_as_text(fz_context *ctx, fz_buffer *buf, fz_stext_block *first_block, int unwrap)
 {
-	do_as_text(ctx, out, page->first_block);
+	fz_stext_block *block;
+	fz_stext_line *line;
+	fz_stext_char *ch;
+	for (block = first_block; block; block = block->next)
+	{
+		if (block->type == FZ_STEXT_BLOCK_TEXT)
+		{
+			for (line = block->u.t.first_line; line; line = line->next)
+			{
+				for (ch = line->first_char; ch; ch = ch->next)
+					fz_append_rune(ctx, buf, ch->c);
+				fz_append_byte(ctx, buf, line->next ? unwrap : '\n');
+			}
+			fz_append_byte(ctx, buf, '\n');
+		}
+		else if (block->type == FZ_STEXT_BLOCK_STRUCT)
+		{
+			if (block->u.s.down != NULL)
+				append_stext_as_text(ctx, buf, block->u.s.down->first_block, unwrap);
+		}
+	}
+}
+
+void
+fz_print_stext_page_as_text(fz_context *ctx, fz_output *out, fz_stext_page *page, int unwrap)
+{
+	write_stext_as_text(ctx, out, page->first_block, unwrap ? ' ' : '\n');
+}
+
+fz_buffer *
+fz_new_buffer_from_stext_page(fz_context *ctx, fz_stext_page *page, int unwrap)
+{
+	fz_buffer *buf = fz_new_buffer(ctx, 256);
+	fz_try(ctx)
+	{
+		append_stext_as_text(ctx, buf, page->first_block, unwrap ? ' ' : '\n');
+	}
+	fz_catch(ctx)
+	{
+		fz_drop_buffer(ctx, buf);
+		fz_rethrow(ctx);
+	}
+	return buf;
 }
 
 /* Text output writer */
@@ -1197,6 +1232,7 @@ typedef struct
 	fz_document_writer super;
 	int format;
 	int number;
+	int unwrap;
 	fz_stext_options opts;
 	fz_stext_page *page;
 	fz_output *out;
@@ -1235,7 +1271,7 @@ text_end_page(fz_context *ctx, fz_document_writer *wri_, fz_device *dev)
 		{
 		default:
 		case FZ_FORMAT_TEXT:
-			fz_print_stext_page_as_text(ctx, wri->out, wri->page);
+			fz_print_stext_page_as_text(ctx, wri->out, wri->page, wri->unwrap);
 			break;
 		case FZ_FORMAT_HTML:
 			fz_print_stext_page_as_html(ctx, wri->out, wri->page, wri->number);
@@ -1297,6 +1333,7 @@ fz_document_writer *
 fz_new_text_writer_with_output(fz_context *ctx, const char *format, fz_output *out, const char *options)
 {
 	fz_text_writer *wri = NULL;
+	const char *val;
 
 	fz_var(wri);
 
@@ -1321,6 +1358,12 @@ fz_new_text_writer_with_output(fz_context *ctx, const char *format, fz_output *o
 			wri->format = FZ_FORMAT_STEXT_JSON;
 			wri->opts.flags |= FZ_STEXT_PRESERVE_SPANS;
 		}
+
+//		if (wri->opts.flags & (FZ_STEXT_DEHYPHENATE | FZ_STEXT_DEHYPHENATE_SOFT))
+//			wri->unwrap = 1;
+
+		if (fz_has_option(ctx, options, "unwrap", &val) && fz_option_eq(val, "yes"))
+			wri->unwrap = 1;
 
 		wri->out = out;
 

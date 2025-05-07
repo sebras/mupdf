@@ -885,7 +885,7 @@ static void dodrawpage(fz_context *ctx, fz_page *page, fz_display_list *list, in
 			}
 			else if (output_format == OUT_TEXT || output_format == OUT_OCR_TEXT)
 			{
-				fz_print_stext_page_as_text(ctx, out, text);
+				fz_print_stext_page_as_text(ctx, out, text, 0);
 				fz_write_printf(ctx, out, "\f\n");
 			}
 		}
