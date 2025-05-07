@@ -829,10 +829,21 @@ fz_add_stext_char_imp(fz_context *ctx, fz_stext_device *dev, fz_font *font, int 
 		cur_line = cur_block->u.t.last_line;
 	}
 
-	if (new_line && (dev->flags & FZ_STEXT_DEHYPHENATE) && is_hyphen(dev->lastchar))
+	if (new_line && (dev->flags & FZ_STEXT_DEHYPHENATE))
 	{
-		remove_last_char(ctx, cur_line);
-		new_line = 0;
+		if (is_hyphen(dev->lastchar))
+		{
+			remove_last_char(ctx, cur_line);
+			new_line = 0;
+		}
+	}
+	else if (new_line && (dev->flags & FZ_STEXT_DEHYPHENATE_SOFT))
+	{
+		if (dev->lastchar == 0xAD)
+		{
+			remove_last_char(ctx, cur_line);
+			new_line = 0;
+		}
 	}
 
 	/* Start a new line */
@@ -1624,6 +1635,8 @@ fz_parse_stext_options(fz_context *ctx, fz_stext_options *opts, const char *stri
 		opts->flags |= FZ_STEXT_INHIBIT_SPACES;
 	if (fz_has_option(ctx, string, "dehyphenate", &val) && fz_option_eq(val, "yes"))
 		opts->flags |= FZ_STEXT_DEHYPHENATE;
+	if (fz_has_option(ctx, string, "dehyphenate", &val) && fz_option_eq(val, "soft"))
+		opts->flags |= FZ_STEXT_DEHYPHENATE_SOFT;
 	if (fz_has_option(ctx, string, "preserve-spans", &val) && fz_option_eq(val, "yes"))
 		opts->flags |= FZ_STEXT_PRESERVE_SPANS;
 	if (fz_has_option(ctx, string, "structured", &val) && fz_option_eq(val, "yes"))

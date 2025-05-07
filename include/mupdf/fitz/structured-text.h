@@ -116,8 +116,11 @@ typedef struct fz_stext_grid_positions fz_stext_grid_positions;
 	to add missing space characters where there are large gaps
 	between characters.
 
-	FZ_STEXT_DEHYPHENATE: If this option is set, hyphens at the
+	FZ_STEXT_DEHYPHENATE: If this option is set, all hyphens at the
 	end of a line will be removed and the lines will be merged.
+
+	FZ_STEXT_DEHYPHENATE_SOFT: If this option is set, soft hyphens (U+00AD)
+	at the end of a line will be removed and the lines will be merged.
 
 	FZ_STEXT_PRESERVE_SPANS: If this option is set, spans on the same line
 	will not be merged. Each line will thus be a span of text with the same
@@ -200,6 +203,7 @@ enum
 	FZ_STEXT_CLIP_RECT = (1<<17),
 	FZ_STEXT_ACCURATE_ASCENDERS = (1<<18),
 	FZ_STEXT_ACCURATE_SIDE_BEARINGS = (1<<19),
+	FZ_STEXT_DEHYPHENATE_SOFT = (1<<20),
 
 	/* An old, deprecated option. */
 	FZ_STEXT_MEDIABOX_CLIP = FZ_STEXT_CLIP
