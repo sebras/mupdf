@@ -1,0 +1,7 @@
+Javascript Examples
+===================
+
+.. toctree::
+	:glob:
+
+	*

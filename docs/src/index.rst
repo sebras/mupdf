@@ -14,8 +14,6 @@ Table of Contents
 	:caption: Guides
 	:maxdepth: 1
 
-	tools/index
-
 	guide/building
 	guide/using-with-c
 	guide/using-with-javascript
@@ -23,12 +21,16 @@ Table of Contents
 	guide/using-with-java
 	guide/using-with-swig
 
+	tools/index
+
 
 .. toctree::
 	:caption: Cookbook
 	:maxdepth: 1
 
+	cookbook/c/index
 	cookbook/progressive-loading
+	cookbook/javascript/index
 
 .. toctree::
 	:caption: Reference
