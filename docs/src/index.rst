@@ -1,53 +1,46 @@
-.. Copyright (C) 2001-2023 Artifex Software, Inc.
-.. All Rights Reserved.
+Welcome to MuPDF
+================
 
+MuPDF is the fast & powerful solution for managing PDF and other document formats.
 
+It is available under either the `GNU GPL Affero license <https://www.gnu.org/licenses/agpl-3.0.html>`_
+or  `licensed for commercial <https://artifex.com/licensing/commercial?utm_source=rtd-mupdf&utm_medium=rtd&utm_content=inline-link>`_
+use from `Artifex Software, Inc <https://artifex.com/?utm_source=rtd-mupdf&utm_medium=rtd&utm_content=inline-link>`_.
 
-.. This is the TOC in the sidebar!
+Table of Contents
+-----------------
 
+.. toctree::
+	:caption: Guides
+	:maxdepth: 1
 
-Welcome to :title:`MuPDF`
-================================
+	tools/index
 
-.. image:: images/mupdf-web-icon.webp
-   :align: left
-   :scale: 20%
-
-
-
-:title:`MuPDF` is a lightweight :title:`PDF`, :title:`XPS`, and :title:`E-book` viewer. It is available under either the `GNU GPL Affero license <https://www.gnu.org/licenses/agpl-3.0.html>`_ or  `licensed for commercial <https://artifex.com/licensing/commercial?utm_source=rtd-mupdf&utm_medium=rtd&utm_content=inline-link>`_ use from `Artifex Software, Inc <https://artifex.com/?utm_source=rtd-mupdf&utm_medium=rtd&utm_content=inline-link>`_.
-
-:title:`MuPDF` consists of a software library, command line tools, and viewers for various platforms. To get started with :title:`MuPDF` a developer should :ref:`acquire the source code<quick_start_acquire_source_code>` and :ref:`build the library<quick_start_building_the_library>`.
-
-
-
-----
+	guide/building
+	guide/using-with-c
+	guide/using-with-javascript
+	guide/using-with-android
+	guide/using-with-java
+	guide/using-with-swig
 
 
 .. toctree::
-   :caption: User Guides
-   :maxdepth: 1
+	:caption: Cookbook
+	:maxdepth: 1
 
-   quick-start-guide.rst
-   using-mupdf.rst
-   mupdf-wasm.rst
-   android-library.rst
-   mupdf-command-line.rst
+	cookbook/progressive-loading
 
 .. toctree::
-   :caption: Reference
-   :maxdepth: 2
+	:caption: Reference
+	:maxdepth: 1
 
-   coordinate-system.rst
-   C-API.rst
-   mupdf-js.rst
-   language-bindings.rst
-   progressive-loading.rst
-
+	reference/common/index
+	reference/c/index
+	reference/javascript/index
 
 .. toctree::
-   :caption: Other
-   :maxdepth: 2
+	:caption: Other
+	:maxdepth: 1
 
-   changes.rst
-   third-party.rst
+	other/changes.rst
+	other/third-party.rst
