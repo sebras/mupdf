@@ -250,6 +250,9 @@ fz_new_output_with_path(fz_context *ctx, const char *filename, int append)
 	if (!strcmp(filename, "/dev/null") || !fz_strcasecmp(filename, "nul:"))
 		return fz_new_output(ctx, 0, NULL, null_write, NULL, NULL);
 
+	if (!strcmp(filename, "-") || !strcmp(filename, "/dev/stdout"))
+		return fz_stdout(ctx);
+
 	/* If <append> is false, we use fopen()'s 'x' flag to force an error if
 	 * some other process creates the file immediately after we have removed
 	 * it - this avoids vulnerability where a less-privilege process can create

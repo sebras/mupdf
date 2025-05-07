@@ -959,7 +959,7 @@ static void dodrawpage(fz_context *ctx, fz_page *page, fz_display_list *list, in
 
 		fz_try(ctx)
 		{
-			if (!output || !strcmp(output, "-"))
+			if (!output)
 				outs = fz_stdout(ctx);
 			else
 			{
