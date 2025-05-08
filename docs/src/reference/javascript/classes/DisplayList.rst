@@ -19,8 +19,6 @@ A display list records all the device calls for playback later. If you want to r
 
     :return: `DisplayList`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var displayList = new mupdf.DisplayList([0,0,100,100]);
@@ -37,8 +35,6 @@ A display list records all the device calls for playback later. If you want to r
     :arg device: :doc:`Device`.
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         displayList.run(device, mupdf.Matrix.identity);
@@ -51,8 +47,6 @@ A display list records all the device calls for playback later. If you want to r
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -72,8 +66,6 @@ A display list records all the device calls for playback later. If you want to r
     :return: :doc:`Pixmap`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var pixmap = displayList.toPixmap(mupdf.Matrix.identity, mupdf.ColorSpace.DeviceRGB, false);
@@ -86,8 +78,6 @@ A display list records all the device calls for playback later. If you want to r
 
     :arg options: `string`.
     :return: :doc:`StructuredText`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -107,8 +97,6 @@ A display list records all the device calls for playback later. If you want to r
     :arg max_hits: `number` Use to limit number of results, defaults to 500.
     :return: `Quad[][]`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 

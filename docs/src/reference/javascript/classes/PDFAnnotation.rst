@@ -22,8 +22,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let bounds = annotation.getBounds()
@@ -35,8 +33,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :arg device: :doc:`Device`.
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -54,8 +50,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: :doc:`Pixmap`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let pixmap = annotation.toPixmap(mupdf.Matrix.identity, mupdf.ColorSpace.DeviceRGB, true)
@@ -69,8 +63,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: :doc:`DisplayList`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let displayList = annotation.toDisplayList()
@@ -82,8 +74,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Get the underlying `PDFObject` for an annotation.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -98,8 +88,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     :arg state: `string` The annotation state to set the appearance for or null for the current state. Only widget annotations of pushbutton, check box, or radio button type have states, which are "Off" or "Yes". For other types of annotations pass null.
     :arg transform: :ref:`Matrix <Glossary_Matrix>`.
     :arg list: `DisplayList`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -116,8 +104,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     :arg resources: `object`. Resources object.
     :arg contents: `string`. Contents string.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setAppearance("N", null, mupdf.Matrix.identity, [0,0,100,100], resources, contents);
@@ -125,8 +111,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 .. method:: update()
 
     Update the appearance stream to account for changes in the annotation.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -139,8 +123,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let hidden = annotation.getHiddenForEditing()
@@ -150,8 +132,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Set a special annotation hidden flag for editing. This flag prevents the annotation from being rendered.
 
     :arg hidden: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -164,8 +144,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: `string`. See: :ref:`Annotation types <PDFPage_annotation_types>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let type = annotation.getType()
@@ -177,8 +155,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: `number`. Representaton of a bit-field of flags specified below.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var flags = annotation.getFlags();
@@ -189,8 +165,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Set the annotation flags.
 
     :arg flags: `number`. Representaton of a bit-field of flags specified below.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -237,8 +211,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var contents = annotation.getContents();
@@ -248,8 +220,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Set the annotation contents.
 
     :arg text: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -261,8 +231,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Get the annotation color, represented as an array of 1, 3, or 4 component values.
 
     :return: :ref:`Color <Glossary_Colors>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -276,8 +244,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :arg color: :ref:`Color <Glossary_Colors>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setColor([0,1,0]);
@@ -288,8 +254,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Get the annotation opacity.
 
     :return: `number`. The :ref:`opacity <Glossary_Alpha>` value.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -303,8 +267,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :arg opacity: `number`. The :ref:`opacity <Glossary_Alpha>` value.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setOpacity(0.5);
@@ -315,8 +277,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Get the annotation creation date as a :title:`JavaScript` `Date` object.
 
     :return: `Date`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -330,8 +290,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :arg date: `Date`. :title:`JavaScript` `Date` object.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setCreationDate(new Date());
@@ -342,8 +300,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Get the annotation modification date as a :title:`JavaScript` `Date` object.
 
     :return: `Date`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -356,8 +312,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :arg date: `Date`. :title:`JavaScript` `Date` object.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setModificationDate(new Date());
@@ -369,8 +323,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: `number`. Quadding value, `0` for left-justified, `1` for centered, `2` for right-justified.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var quadding = annotation.getQuadding();
@@ -381,8 +333,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Set the annotation quadding (justification).
 
     :arg value: `number`. Quadding value, `0` for left-justified, `1` for centered, `2` for right-justified.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -396,8 +346,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var language = annotation.getLanguage();
@@ -408,8 +356,6 @@ To get the annotations on a page see: :meth:`getAnnotations`, to create an annot
     Set the annotation language.
 
     :arg language: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -431,8 +377,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasRect = annotation.hasRect();
@@ -445,8 +389,6 @@ These properties are only present for some annotation types, so support for them
     Get the annotation bounding box.
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -461,8 +403,6 @@ These properties are only present for some annotation types, so support for them
 
     :arg rect: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setRect([0,0,100,100]);
@@ -473,8 +413,6 @@ These properties are only present for some annotation types, so support for them
     Get the :ref:`default text appearance <Glossary_Default_Appearance_Text_Object>` used for free text annotations.
 
     :return: `{font:string, size:number, color:Color}` Returns :ref:`a default text appearance <Glossary_Default_Appearance_Text_Object>` with the key/value pairs.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -490,8 +428,6 @@ These properties are only present for some annotation types, so support for them
     :arg size: `number`.
     :arg color: :ref:`Color <Glossary_Colors>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setDefaultAppearance("Helv", 16, [0,0,0]);
@@ -504,8 +440,6 @@ These properties are only present for some annotation types, so support for them
     Checks whether the annotation has support for an interior color.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -520,8 +454,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: :ref:`Color <Glossary_Colors>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var interiorColor = annotation.getInteriorColor();
@@ -533,8 +465,6 @@ These properties are only present for some annotation types, so support for them
     Sets the annotation interior color.
 
     :arg color: :ref:`Color <Glossary_Colors>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -548,8 +478,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasAuthor = annotation.hasAuthor();
@@ -562,8 +490,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var author = annotation.getAuthor();
@@ -574,8 +500,6 @@ These properties are only present for some annotation types, so support for them
     Sets the annotation author.
 
     :arg author: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -588,8 +512,6 @@ These properties are only present for some annotation types, so support for them
     Checks the support for :ref:`line ending styles <Glossary_Line_Ending_Styles>`.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -605,8 +527,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `{start:string, end:string}` Returns an object with the key/value pairs.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var lineEndingStyles = annotation.getLineEndingStyles();
@@ -619,8 +539,6 @@ These properties are only present for some annotation types, so support for them
 
     :arg start: `PDFAnnotationLineEndingStyle`.
     :arg end: `PDFAnnotationLineEndingStyle`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -635,8 +553,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasIcon = annotation.hasIcon();
@@ -650,8 +566,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var icon = annotation.getIcon();
@@ -662,8 +576,6 @@ These properties are only present for some annotation types, so support for them
     Sets the annotation icon name, either one of the standard :ref:`icon names <Glossary_Icon_Names>`, or something custom. Note that standard icon names can be used to resynthesize the annotation apperance, but custom names cannot.
 
     :arg name: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -676,8 +588,6 @@ These properties are only present for some annotation types, so support for them
     Checks the support for annotation line.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -694,8 +604,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `Point[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var line = annotation.getLine();
@@ -709,8 +617,6 @@ These properties are only present for some annotation types, so support for them
     :arg a: :ref:`Point <Glossary_Points>`.
     :arg b: :ref:`Point <Glossary_Points>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setLine([100,100], [150, 175]);
@@ -721,8 +627,6 @@ These properties are only present for some annotation types, so support for them
     Checks the support for annotation popup.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -735,8 +639,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var popupRect = annotation.getPopup();
@@ -746,8 +648,6 @@ These properties are only present for some annotation types, so support for them
     Set annotation popup rectangle.
 
     :arg rect: :ref:`Rect <Glossary_Rectangles>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -760,8 +660,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasOpen = annotation.hasOpen();
@@ -773,8 +671,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var isOpen = annotation.getIsOpen();
@@ -785,8 +681,6 @@ These properties are only present for some annotation types, so support for them
     Set annotation open state.
 
     :arg state: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -804,8 +698,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasFileSpec = annotation.hasFilespec();
@@ -821,8 +713,6 @@ These properties are only present for some annotation types, so support for them
 
     :return: `PDFObject` :ref:`File Specification Object <Glossary_Object_Filespec_Params_Object>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var fileSpec = annotation.getFilespec();
@@ -836,8 +726,6 @@ These properties are only present for some annotation types, so support for them
 
     :arg fileSpec: `PDFObject` :ref:`File Specification object <Glossary_Object_Filespec_Params_Object>`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -864,8 +752,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasBorder = annotation.hasBorder();
@@ -880,8 +766,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var borderStyle = annotation.getBorderStyle();
@@ -893,8 +777,6 @@ The border drawn around some annotations can be controlled by:
     Set the annotation :ref:`border style <Glossary_Border_Style>`.
 
     :arg: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -910,8 +792,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var w = annotation.getBorderWidth();
@@ -923,8 +803,6 @@ The border drawn around some annotations can be controlled by:
     Set the border width in points. Retains any existing border effects.
 
     :arg width: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -941,8 +819,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var dashCount = annotation.getBorderDashCount();
@@ -954,8 +830,6 @@ The border drawn around some annotations can be controlled by:
 
     :arg idx: `number`. Item index.
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -971,8 +845,6 @@ The border drawn around some annotations can be controlled by:
 
     :arg dashPattern: `number[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.setBorderDashPattern([2.0, 1.0, 4.0, 1.0]);
@@ -983,8 +855,6 @@ The border drawn around some annotations can be controlled by:
 
 
     Clear the entire border dash pattern for an annotation.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -999,8 +869,6 @@ The border drawn around some annotations can be controlled by:
     Append an item (of the given length) to the end of the border dash pattern.
 
     :arg length: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1017,8 +885,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasEffect = annotation.hasBorderEffect();
@@ -1033,8 +899,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var effect = annotation.getBorderEffect();
@@ -1046,8 +910,6 @@ The border drawn around some annotations can be controlled by:
     Set the :ref:`annotation border effect <Glossary_Border_Effect>`.
 
     :arg: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1063,8 +925,6 @@ The border drawn around some annotations can be controlled by:
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var intensity = annotation.getBorderEffectIntensity();
@@ -1079,8 +939,6 @@ The border drawn around some annotations can be controlled by:
     Set the annotation border effect intensity. Recommended values are between `0` and `2` inclusive.
 
     :arg: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1098,8 +956,6 @@ Ink annotations consist of a number of strokes, each consisting of a sequence of
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasInkList = annotation.hasInkList();
@@ -1111,8 +967,6 @@ Ink annotations consist of a number of strokes, each consisting of a sequence of
 
     :return: `Point[][]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var inkList = annotation.getInkList();
@@ -1122,8 +976,6 @@ Ink annotations consist of a number of strokes, each consisting of a sequence of
     Set the annotation ink list, represented as an array of strokes, each an array of points each an array of its X/Y coordinates.
 
     :arg inkList: :ref:`Point[][] <Glossary_Points>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1144,8 +996,6 @@ Ink annotations consist of a number of strokes, each consisting of a sequence of
 
     Clear the list of ink strokes for the annotation.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.clearInkList();
@@ -1161,8 +1011,6 @@ Ink annotations consist of a number of strokes, each consisting of a sequence of
 
     Add a new empty stroke to the ink annotation.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.addInkListStroke();
@@ -1174,8 +1022,6 @@ Ink annotations consist of a number of strokes, each consisting of a sequence of
     Append a vertex to end of the last stroke in the ink annotation.
 
     :arg v: :ref:`Point <Glossary_Points>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1192,8 +1038,6 @@ Text markup and redaction annotations consist of a set of quadadrilaterals contr
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasQuadPoints = annotation.hasQuadPoints();
@@ -1206,8 +1050,6 @@ Text markup and redaction annotations consist of a set of quadadrilaterals contr
 
     :return: `Quad[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var quadPoints = annotation.getQuadPoints();
@@ -1217,8 +1059,6 @@ Text markup and redaction annotations consist of a set of quadadrilaterals contr
     Set the annotation :ref:`QuadPoints <Glossary_Quads>`, describing the areas affected by text markup annotations and link annotations.
 
     :arg quadList: `Quad[]`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1232,8 +1072,6 @@ Text markup and redaction annotations consist of a set of quadadrilaterals contr
 
     Clear the list of :ref:`QuadPoints <Glossary_Quads>` for the annotation.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.clearQuadPoints();
@@ -1244,8 +1082,6 @@ Text markup and redaction annotations consist of a set of quadadrilaterals contr
     Append a single :ref:`QuadPoints <Glossary_Quads>` as an array of 8 elements, where each pair are the X/Y coordinates of a corner of the quad.
 
     :arg quad: :ref:`Quad <Glossary_Quads>`
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1262,8 +1098,6 @@ Polygon and polyline annotations consist of a sequence of vertices with a straig
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var hasVertices = annotation.hasVertices();
@@ -1277,8 +1111,6 @@ Polygon and polyline annotations consist of a sequence of vertices with a straig
 
     :return: `Point[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var vertices = annotation.getVertices();
@@ -1289,8 +1121,6 @@ Polygon and polyline annotations consist of a sequence of vertices with a straig
     Set the annotation vertices, represented as an array of vertices each an array of its X/Y coordinates.
 
     :arg vertices: `Point[]`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1304,8 +1134,6 @@ Polygon and polyline annotations consist of a sequence of vertices with a straig
 
     Clear the list of vertices for the annotation.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         annotation.clearVertices();
@@ -1316,8 +1144,6 @@ Polygon and polyline annotations consist of a sequence of vertices with a straig
     Append a single vertex as an array of its X/Y coordinates.
 
     :arg vertex: `Point`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -1535,8 +1361,6 @@ Once redactions are added to a page you can *apply* them, which is an irreversab
     .. note::
 
         Redactions are secure as they remove the affected content completely.
-
-    |example_tag|
 
     .. code-block:: javascript
 

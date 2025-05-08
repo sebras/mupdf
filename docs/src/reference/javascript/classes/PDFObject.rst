@@ -28,8 +28,6 @@ All functions that take `PDFObjects`, do automatic translation between
     :arg ...path: :ref:`PDFObjectPath <PDFObject_PDFObjectPath>`.
     :return: The value for the key or index.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var dict = pdfDocument.newDictionary();
@@ -46,8 +44,6 @@ All functions that take `PDFObjects`, do automatic translation between
     :arg key: `number` | `string` | `PDFObject`.
     :arg value: `any`. The value for the key or index.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var dict = pdfDocument.newDictionary();
@@ -61,8 +57,6 @@ All functions that take `PDFObjects`, do automatic translation between
     Delete a reference from a `PDFObject`.
 
     :arg key: `number` | `string` | `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -81,8 +75,6 @@ All functions that take `PDFObjects`, do automatic translation between
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var resolvedObj = pdfObj.resolve();
@@ -92,8 +84,6 @@ All functions that take `PDFObjects`, do automatic translation between
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var result = pdfObj.isArray();
@@ -101,8 +91,6 @@ All functions that take `PDFObjects`, do automatic translation between
 .. method:: isDictionary()
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -113,8 +101,6 @@ All functions that take `PDFObjects`, do automatic translation between
     Iterate over all the entries in a dictionary or array and call a function for each value-key pair.
 
     :arg fn: Function in the format `function(value,key){...}`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -127,8 +113,6 @@ All functions that take `PDFObjects`, do automatic translation between
 
     :arg value: `any`. Item to add.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pdfObj.push("item");
@@ -139,8 +123,6 @@ All functions that take `PDFObjects`, do automatic translation between
     Returns the object as a pretty-printed string.
 
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -157,8 +139,6 @@ All functions that take `PDFObjects`, do automatic translation between
 
     :return: `null` | `boolean` | `number` | `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.valueOf();
@@ -170,8 +150,6 @@ All functions that take `PDFObjects`, do automatic translation between
 
     :return: `boolean`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -185,8 +163,6 @@ All functions that take `PDFObjects`, do automatic translation between
     :return: `number`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.asIndirect();
@@ -198,8 +174,6 @@ All functions that take `PDFObjects`, do automatic translation between
 
     :return: `boolean`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -220,8 +194,6 @@ The only way to access a stream is via an indirect object, since all streams are
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.isStream();
@@ -233,8 +205,6 @@ The only way to access a stream is via an indirect object, since all streams are
 
     :return: `Buffer`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var buffer = pdfObj.readStream();
@@ -244,8 +214,6 @@ The only way to access a stream is via an indirect object, since all streams are
     Read the raw, uncompressed, contents of the stream object into a `Buffer`.
 
     :return: `Buffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -257,8 +225,6 @@ The only way to access a stream is via an indirect object, since all streams are
 
     :arg obj: `any`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pdfObj.writeObject(obj);
@@ -269,8 +235,6 @@ The only way to access a stream is via an indirect object, since all streams are
     This will update the "Length", "Filter" and "DecodeParms" automatically.
 
     :arg buf: `AnyBuffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -286,8 +250,6 @@ The only way to access a stream is via an indirect object, since all streams are
 
     :arg buf: `AnyBuffer`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -307,8 +269,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.isNull();
@@ -318,8 +278,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
     Returns *true* if the object is a `boolean` object.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -331,8 +289,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.asBoolean();
@@ -342,8 +298,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
     Returns *true* if the object is an `integer` object.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -355,8 +309,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.isNumber();
@@ -366,8 +318,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
     Get the number primitive value.
 
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -379,8 +329,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.isName();
@@ -390,8 +338,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
     Get the name as a string.
 
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -403,8 +349,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.isString();
@@ -415,8 +359,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var val = pdfObj.asString();
@@ -426,8 +368,6 @@ Primitive :title:`PDF` objects such as booleans, names, and numbers can usually 
     Convert a string to an array of byte values.
 
     :return: `Uint8Array`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

@@ -14,8 +14,6 @@ PDFDocument
 
     :return: `PDFDocument`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let document = mupdf.PDFDocument.openDocument(fs.readFileSync("test.pdf"))
@@ -56,8 +54,6 @@ PDFDocument
 
     :return: :doc:`PDFGraftMap`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var graftMap = pdfDocument.newGraftMap();
@@ -68,8 +64,6 @@ PDFDocument
     Deep copy an object into the destination document. This function will not remember previously copied objects. If you are copying several objects from the same source document using multiple calls, you should use a graft map instead.
 
     :arg obj: `PDFObject` to graft.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -84,8 +78,6 @@ PDFDocument
     :arg srcDoc: `PDFDocument`. Source document.
     :arg srcPage: `number`. Source page number.
 
-    |example_tag|
-
     This would copy the first page of the source document (`0`) to the last page (-1) of the current PDF document.
 
     .. code-block:: javascript
@@ -99,8 +91,6 @@ PDFDocument
     Delete an embedded file by name.
 
     :arg filename: `string`. The name of the file.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -136,8 +126,6 @@ PDFDocument
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var needsPassword = document.needsPassword();
@@ -168,8 +156,6 @@ PDFDocument
           - Is Owner password and is okay
         * - `6`
           - Is both User & Owner password and is okay
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -209,8 +195,6 @@ PDFDocument
           - Can print high-quality
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var canEdit = document.hasPermission("edit");
@@ -222,8 +206,6 @@ PDFDocument
 
     :arg key: `string`.
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -239,8 +221,6 @@ PDFDocument
     :arg key: `string`.
     :arg value: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         document.setMetaData("info:Author", "My Name");
@@ -252,8 +232,6 @@ PDFDocument
     Count the number of pages in the document.
 
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -268,8 +246,6 @@ PDFDocument
     :return: `[OutlineItem]`. An array of :ref:`OutlineItem <Glossary_Outline_Items>` objects.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var outline = document.loadOutline();
@@ -280,8 +256,6 @@ PDFDocument
     Returns an :doc:`OutlineIterator` for the document outline.
 
     :return: :doc:`OutlineIterator`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -294,8 +268,6 @@ PDFDocument
 
     :arg uri: `string` | :doc:`Link`.
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -310,8 +282,6 @@ PDFDocument
     :arg uri: `string`.
     :return: :ref:`Link destination <Glossary_Object_Protocols_Link_Destination_Object>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var linkDestination = document.resolveLinkDestination(uri);
@@ -324,8 +294,6 @@ PDFDocument
     :arg dest: `LinkDest`. :ref:`Link destination <Glossary_Object_Protocols_Link_Destination_Object>`.
     :return: `string`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -343,8 +311,6 @@ PDFDocument
     :arg prefix: `string`. Define a prefix for the labels.
     :arg start: `number` The ordinal with which to start numbering.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pdfDocument.setPageLabels(0, "D", "Prefix", 1);
@@ -355,8 +321,6 @@ PDFDocument
     Removes any associated page label from the page.
 
     :arg index: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -384,8 +348,6 @@ PDFDocument
 
     :return: `PDFObject`. The trailer dictionary.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var dict = pdfDocument.getTrailer();
@@ -396,8 +358,6 @@ PDFDocument
     Object number `0` is reserved, and may not be used for anything. See: :ref:`PDF object access <PDFDocument_Object_Access>`.
 
     :return: `number` Object count.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -410,8 +370,6 @@ PDFDocument
 
     :return: `PDFObject`. The new object.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = pdfDocument.createObject();
@@ -422,8 +380,6 @@ PDFDocument
     Delete the object referred to by an indirect reference or its object number.
 
     :arg num: `number | PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -436,8 +392,6 @@ PDFDocument
 
     :arg options: `string`.
     :return: `Buffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -554,8 +508,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var ref = pdfDocument.addObject(obj);
@@ -569,8 +521,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
     :arg obj: `any`. The object to add the stream to.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -587,8 +537,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var stream = pdfDocument.addRawStream(buffer, object);
@@ -599,8 +547,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
     Create a new null object.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -616,8 +562,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = pdfDocument.newBoolean(true);
@@ -630,8 +574,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
     :arg v: `number`.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -646,8 +588,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = pdfDocument.newReal(7.3);
@@ -661,8 +601,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = pdfDocument.newString("hello");
@@ -675,8 +613,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
     :arg v: `Uint8Array`.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -692,8 +628,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = pdfDocument.newName("hello");
@@ -706,8 +640,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
     :arg v: `number`.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -723,8 +655,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
 
     :return: `PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = pdfDocument.newArray();
@@ -737,8 +667,6 @@ Some dictionaries in :title:`PDF` also have attached binary data. These are call
     :arg cap: `number`. Defaults to `8`.
 
     :return: `PDFObject`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

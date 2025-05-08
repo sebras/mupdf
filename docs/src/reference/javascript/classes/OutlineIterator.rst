@@ -18,8 +18,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
 
     :return: `OutlineItem` | `null`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var obj = outlineIterator.item();
@@ -29,8 +27,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
     Move the iterator position to "next".
 
     :return: `number` which is negative if this movement is not possible, `0` if the new position has a valid item, or `1` if the new position has no item but one can be inserted here.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -42,8 +38,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
 
     :return: `number` which is negative if this movement is not possible, `0` if the new position has a valid item, or `1` if the new position has no item but one can be inserted here.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var result = outlineIterator.prev();
@@ -53,8 +47,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
     Move the iterator position "up".
 
     :return: `number` which is negative if this movement is not possible, `0` if the new position has a valid item, or `1` if the new position has no item but one can be inserted here.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -66,8 +58,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
     Move the iterator position "down".
 
     :return: `number` which is negative if this movement is not possible, `0` if the new position has a valid item, or `1` if the new position has no item but one can be inserted here.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -83,8 +73,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
 
     :return: `number` which is `0` if the current position has a valid item, or `1` if the position has no valid item.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var result = outlineIterator.insert(item);
@@ -96,8 +84,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
 
     :return: `number` which is `0` if the new position has a valid item, or `1` if the position contains no valid item, but one may be inserted at this position.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         outlineIterator.delete();
@@ -108,8 +94,6 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
 
     :arg item: :ref:`OutlineItem <Glossary_Outline_Items>`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 

@@ -15,8 +15,6 @@ PDFPage
 
     :return: `PDFPage`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let page = doc.loadPage(0); // returns the first page of the document
@@ -29,8 +27,6 @@ PDFPage
     Returns a :ref:`rectangle <Glossary_Rectangles>` containing the page dimensions.
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -56,8 +52,6 @@ PDFPage
 
     :return: :doc:`StructuredText`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let sText = page.toStructuredText("preserve-whitespace,ignore-actualtext");
@@ -74,8 +68,6 @@ PDFPage
     :arg box: :ref:`PageBox <Glossary_PageBox>`. Default is "CropBox".
 
     :return: `Pixmap`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -98,8 +90,6 @@ PDFPage
     :return: :doc:`DisplayList`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var displayList = page.toDisplayList();
@@ -114,8 +104,6 @@ PDFPage
     :arg rect: Rectangle specifying the active area on the page the link should cover.
     :arg destinationUri: `string` containing URI.
     :return: :doc:`Link`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -133,8 +121,6 @@ PDFPage
     :arg type: `string` representing :ref:`annotation type <Glossary_Annotation_Types>`.
     :return: :doc:`PDFAnnotation`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var annot = pdfPage.createAnnotation("Text");
@@ -147,8 +133,6 @@ PDFPage
     Delete a :doc:`PDFAnnotation` from the page.
 
     :arg ref: :doc:`PDFAnnotation`
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -174,8 +158,6 @@ PDFPage
     :arg maxHits: `number`. Defaults to 50 unless otherwise specified.
     :return: `Quad[][]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let results = page.search("my search phrase");
@@ -191,8 +173,6 @@ PDFPage
 .. method:: update()
 
     Loop through all annotations of the page and update them. Returns true if re-rendering is needed because at least one annotation was changed (due to either events or :title:`JavaScript` actions or annotation editing).
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -231,8 +211,6 @@ PDFPage
 
         Redactions are secure as they remove the affected content completely.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pdfPage.applyRedactions(true, mupdf.PDFPage.REDACT_IMAGE_REMOVE);
@@ -244,8 +222,6 @@ PDFPage
 
     :return: `PDFAnnotation[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let annots = pdfPage.getAnnotations();
@@ -255,8 +231,6 @@ PDFPage
     Returns an array of all widgets on the page.
 
     :return: `PDFWidget[]`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -279,8 +253,6 @@ PDFPage
 
     :return: `Link[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let links = page.getLinks();
@@ -292,8 +264,6 @@ PDFPage
 
     :return: :doc:`PDFObject`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let obj = page.getObject();
@@ -304,8 +274,6 @@ PDFPage
     Returns an array with the key/value pairs for the page resources object.
 
     :return: `{key:string | number, value:string}[]`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -321,8 +289,6 @@ PDFPage
     :arg box: :ref:`PageBox <Glossary_PageBox>`.
     :arg rect: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         page.setPageBox("TrimBox", [10,10, 585, 832]);
@@ -337,8 +303,6 @@ PDFPage
     :arg device: :doc:`Device`.
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         page.run(device, mupdf.Matrix.identity);
@@ -350,8 +314,6 @@ PDFPage
 
     :arg device: :doc:`Device`.
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -365,8 +327,6 @@ PDFPage
     :arg device: :doc:`Device`.
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         page.runPageAnnots(device, mupdf.Matrix.identity);
@@ -379,8 +339,6 @@ PDFPage
     :arg device: :doc:`Device`.
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         page.runPageWidgets(device, mupdf.Matrix.identity);
@@ -391,8 +349,6 @@ PDFPage
     Returns the page number as a string using the numbering scheme of the document.
 
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

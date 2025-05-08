@@ -14,8 +14,6 @@ Image
 
     :return: `Image`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let image = new mupdf.Image(fs.readFileSync("logo.png"))
@@ -29,8 +27,6 @@ Image
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var width = image.getWidth();
@@ -42,8 +38,6 @@ Image
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var height = image.getHeight();
@@ -53,8 +47,6 @@ Image
     Returns the x resolution for the `Image` in dots per inch.
 
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -67,8 +59,6 @@ Image
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var yRes = image.getYResolution();
@@ -79,8 +69,6 @@ Image
     Returns the :doc:`ColorSpace` for the `Image`.
 
     :return: :doc:`ColorSpace`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -93,8 +81,6 @@ Image
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var num = image.getNumberOfComponents();
@@ -106,8 +92,6 @@ Image
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var bits = image.getBitsPerComponent();
@@ -117,8 +101,6 @@ Image
     Returns *true* if this image is an image mask.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -130,8 +112,6 @@ Image
     Get another `Image` used as a mask for this one.
 
     :return: `Image` (or `null`).
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -145,8 +125,6 @@ Image
 
     :return: :doc:`Pixmap`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 

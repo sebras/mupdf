@@ -35,8 +35,6 @@ Font
 
     :return: `Font`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var font = new mupdf.Font("Times-Roman");
@@ -51,8 +49,6 @@ Font
     :arg data: `AnyBuffer`. Buffer of font data.
 
     :return: `Font`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -69,8 +65,6 @@ Font
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var name = font.getName();
@@ -83,8 +77,6 @@ Font
     :arg unicode: `number`. The unicode character.
 
     :return: `number`. Glyph index.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -100,8 +92,6 @@ Font
 
     :return: `number`. Width for the glyph.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var width = font.advanceGlyph(0x42);
@@ -112,8 +102,6 @@ Font
     Returns `true` if font is bold.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -126,8 +114,6 @@ Font
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var isItalic = font.isItalic();
@@ -139,8 +125,6 @@ Font
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var isMono = font.isMono();
@@ -151,8 +135,6 @@ Font
     Returns `true` if font is serif.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

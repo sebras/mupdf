@@ -15,8 +15,6 @@ DisplayListDevice
 
     :return: `DisplayListDevice`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var myDisplayList = new mupdf.DisplayList([0,0,100,100]);

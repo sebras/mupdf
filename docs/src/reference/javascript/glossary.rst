@@ -71,8 +71,6 @@ The convenience type is defined as follows:
 
    The identity matrix, short hand for `[1,0,0,1,0,0]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.identity;
@@ -88,8 +86,6 @@ The convenience type is defined as follows:
 
    :return: `[a,b,c,d,e,f]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.scale(2,2);
@@ -104,8 +100,6 @@ The convenience type is defined as follows:
 
    :return: `[a,b,c,d,e,f]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.translate(2,2);
@@ -117,8 +111,6 @@ The convenience type is defined as follows:
    :arg theta: `number`. Rotation value.
 
    :return: `[a,b,c,d,e,f]`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -133,8 +125,6 @@ The convenience type is defined as follows:
 
    :return: `[a,b,c,d,e,f]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.concat([1,1,1,1,1,1], [2,2,2,2,2,2]);
@@ -147,8 +137,6 @@ The convenience type is defined as follows:
    :arg matrix: `[a,b,c,d,e,f]`. Matrix array.
 
    :return: `[a,b,c,d,e,f]`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -188,8 +176,6 @@ The convenience type is defined as follows:
 
    :return: `boolean`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var isEmpty = mupdf.Rect.isEmpty([0,0,0,0]); // true
@@ -205,8 +191,6 @@ The convenience type is defined as follows:
 
    :return: `boolean`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var isValid = mupdf.Rect.isValid([0,0,100,100]); // true
@@ -220,8 +204,6 @@ The convenience type is defined as follows:
    :arg rect: `[x1,y1,x2,y2]`. Rectangle array.
 
    :return: `boolean`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -238,8 +220,6 @@ The convenience type is defined as follows:
    :arg matrix: `[a,b,c,d,e,f]`. `Matrix` array.
 
    :return: `[x1,y1,x2,y2]`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -716,8 +696,6 @@ The stroking state is a dictionary with keys for:
 `dashes`
     Array of on/off dash lengths.
 
-
-|example_tag|
 
     `{dashes:[5,10], lineWidth:3, lineCap:'Round'}`
 

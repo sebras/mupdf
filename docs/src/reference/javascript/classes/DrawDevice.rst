@@ -18,8 +18,6 @@ The `DrawDevice` can be used to render to a :doc:`Pixmap`; either by :ref:`runni
 
     :return: `DrawDevice`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var drawDevice = new mupdf.DrawDevice(mupdf.Matrix.identity, pixmap);

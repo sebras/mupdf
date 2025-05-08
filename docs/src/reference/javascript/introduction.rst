@@ -95,8 +95,6 @@ This matrix is represented in :title:`JavaScript` as `[a,b,c,d,e,f]`.
 
    The identity matrix, short hand for `[1,0,0,1,0,0]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.identity;
@@ -112,8 +110,6 @@ This matrix is represented in :title:`JavaScript` as `[a,b,c,d,e,f]`.
 
    :return: `[a,b,c,d,e,f]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.scale(2,2);
@@ -128,8 +124,6 @@ This matrix is represented in :title:`JavaScript` as `[a,b,c,d,e,f]`.
 
    :return: `[a,b,c,d,e,f]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.translate(2,2);
@@ -141,8 +135,6 @@ This matrix is represented in :title:`JavaScript` as `[a,b,c,d,e,f]`.
    :arg theta: Rotation value.
 
    :return: `[a,b,c,d,e,f]`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -157,8 +149,6 @@ This matrix is represented in :title:`JavaScript` as `[a,b,c,d,e,f]`.
 
    :return: `[a,b,c,d,e,f]`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var m = mupdf.Matrix.concat([1,1,1,1,1,1], [2,2,2,2,2,2]);
@@ -171,8 +161,6 @@ This matrix is represented in :title:`JavaScript` as `[a,b,c,d,e,f]`.
    :arg matrix: Matrix array.
 
    :return: `[a,b,c,d,e,f]`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -202,8 +190,6 @@ If the minimum x coordinate is bigger than the maximum x coordinate, :title:`MuP
 
    :return: `Boolean`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var isEmpty = mupdf.Rect.isEmpty([0,0,0,0]); // true
@@ -219,8 +205,6 @@ If the minimum x coordinate is bigger than the maximum x coordinate, :title:`MuP
 
    :return: `Boolean`.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var isValid = mupdf.Rect.isValid([0,0,100,100]); // true
@@ -234,8 +218,6 @@ If the minimum x coordinate is bigger than the maximum x coordinate, :title:`MuP
    :arg rect: Rectangle array.
 
    :return: `Boolean`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -252,8 +234,6 @@ If the minimum x coordinate is bigger than the maximum x coordinate, :title:`MuP
    :arg matrix: Matrix array.
 
    :return: `[ulx,uly,lrx,lry]`.
-
-   |example_tag|
 
    .. code-block:: javascript
 
@@ -336,8 +316,6 @@ Global :title:`MuPDF` methods
 
    :arg ...: Arguments to print.
 
-   |example_tag|
-
    .. code-block:: javascript
 
       var document = new Document.openDocument("my_pdf.pdf");
@@ -365,8 +343,6 @@ Global :title:`MuPDF` methods
 
    :arg object: Object to format.
 
-
-   |example_tag|
 
    .. code-block:: javascript
 

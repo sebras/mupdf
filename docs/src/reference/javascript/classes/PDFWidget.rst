@@ -19,8 +19,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var type = widget.getFieldType();
@@ -31,8 +29,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     Return the field flags. Refer to the :title:`PDF` specification for their meanings.
 
     :return: `number` which determines the bit-field value.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -45,8 +41,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var rect = widget.getRect();
@@ -58,8 +52,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
 
     :arg rect: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         widget.setRect([0,0,100,100]);
@@ -70,8 +62,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     Get maximum allowed length of the string value.
 
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -85,8 +75,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     :return: `string`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var value = widget.getValue();
@@ -98,8 +86,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
 
     :arg value: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         widget.setTextValue("Hello World!");
@@ -109,8 +95,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     Sets the choice value against the widget.
 
     :arg value: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -123,8 +107,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var state = widget.toggle();
@@ -134,8 +116,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     Returns an array of strings which represents the value for each corresponding radio button or checkbox field.
 
     :return: `string[]`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -149,8 +129,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     :return: `string`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var label = widget.getLabel();
@@ -159,8 +137,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
 .. method:: update()
 
     Update the appearance stream to account for changes to the widget.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -171,8 +147,6 @@ To get the widgets on a page see: :meth:`getWidgets()`.
     If the value is read only and the widget cannot be interacted with.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

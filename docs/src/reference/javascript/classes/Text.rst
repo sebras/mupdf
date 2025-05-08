@@ -17,8 +17,6 @@ A `Text` object contains text. See the :meth:`fillText` method on :doc:`Device` 
 
     :return: `Text`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var text = new mupdf.Text();
@@ -48,8 +46,6 @@ A `Text` object contains text. See the :meth:`fillText` method on :doc:`Device` 
     :arg uni: `number`. Unicode.
     :arg wmode: `number`. `0` (default) for horizontal writing, and `1` for vertical writing.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         text.showGlyph(new mupdf.Font("Times-Roman"), mupdf.Matrix.identity, 21, 0x66, 0);
@@ -65,8 +61,6 @@ A `Text` object contains text. See the :meth:`fillText` method on :doc:`Device` 
     :arg str: `string`. Content for `Text` object.
     :arg wmode: `number`. `0` (default) for horizontal writing, and `1` for vertical writing.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         text.showString(new mupdf.Font("Times-Roman"), mupdf.Matrix.identity, "Hello World");
@@ -76,8 +70,6 @@ A `Text` object contains text. See the :meth:`fillText` method on :doc:`Device` 
 
     :arg walker: `TextWalker`. Function with protocol methods, see example below for details.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 

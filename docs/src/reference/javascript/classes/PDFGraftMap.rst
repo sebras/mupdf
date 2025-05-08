@@ -14,8 +14,6 @@ See :meth:`newGraftMap` on the :doc:`PDFDocument` class to create a graft map.
 
     :arg object: `PDFObject` to graft.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var map = document.newGraftMap();
@@ -30,8 +28,6 @@ See :meth:`newGraftMap` on the :doc:`PDFDocument` class to create a graft map.
     :arg to: `number`. The page number to insert the page before. Page numbers start at `0` and `-1` means at the end of the document.
     :arg srcDoc: `PDFDocument`. Source document.
     :arg srcPage: `number`. Source page number.
-
-    |example_tag|
 
     .. code-block:: javascript
 

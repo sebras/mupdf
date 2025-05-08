@@ -14,8 +14,6 @@ A `StrokeState` object is used to define stroke styles.
 
     :return: `StrokeState`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var strokeState = new mupdf.StrokeState();
@@ -29,8 +27,6 @@ A `StrokeState` object is used to define stroke styles.
 
     :arg style: `string` | `number`. See :ref:`LINE_CAP <StrokeState_enumerations>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         strokeState.setLineCap("Butt");
@@ -41,8 +37,6 @@ A `StrokeState` object is used to define stroke styles.
     Gets a line cap from an enumeration.
 
     :return: `number`. See :ref:`LINE_CAP <StrokeState_enumerations>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -55,8 +49,6 @@ A `StrokeState` object is used to define stroke styles.
 
     :arg style: `string` | `number`. See :ref:`LINE_JOIN <StrokeState_enumerations>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         strokeState.setLineJoin("Round");
@@ -68,8 +60,6 @@ A `StrokeState` object is used to define stroke styles.
 
     :return: `number`. See :ref:`LINE_JOIN <StrokeState_enumerations>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var lineJoin = strokeState.getLineJoin();
@@ -78,8 +68,6 @@ A `StrokeState` object is used to define stroke styles.
 .. method:: setLineWidth(width:number)
 
     :arg width: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -90,8 +78,6 @@ A `StrokeState` object is used to define stroke styles.
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var width = strokeState.getLineWidth();
@@ -100,8 +86,6 @@ A `StrokeState` object is used to define stroke styles.
 .. method:: setMiterLimit(width:number)
 
     :arg width: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -112,8 +96,6 @@ A `StrokeState` object is used to define stroke styles.
 
 
     :return: `number`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

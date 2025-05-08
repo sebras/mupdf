@@ -35,8 +35,6 @@ ColorSpace
 
     :return: `ColorSpace`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let icc_colorspace = new mupdf.ColorSpace(fs.readFileSync("SWOP.icc"), "SWOP");
@@ -52,8 +50,6 @@ ColorSpace
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         let cs = mupdf.ColorSpace.DeviceRGB;
@@ -65,8 +61,6 @@ ColorSpace
     Return name of `ColorSpace`.
 
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -80,8 +74,6 @@ ColorSpace
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var bool = colorSpace.isGray();
@@ -93,8 +85,6 @@ ColorSpace
     Returns `true` if the object is an RGB color space.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -108,8 +98,6 @@ ColorSpace
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var bool = colorSpace.isCMYK();
@@ -120,8 +108,6 @@ ColorSpace
     Returns `true` if the object is an Indexed color space.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -134,8 +120,6 @@ ColorSpace
 
     :return: `boolean`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var bool = colorSpace.isLab();
@@ -146,8 +130,6 @@ ColorSpace
     Returns `true` if the object is a Device N color space.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -161,8 +143,6 @@ ColorSpace
     Returns `true` if the object is a subtractive color space.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -186,8 +166,6 @@ ColorSpace
     - "Lab"
     - "Indexed"
     - "Separation"
-
-    |example_tag|
 
     .. code-block:: javascript
 

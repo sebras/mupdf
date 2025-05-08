@@ -14,8 +14,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
 
     :return: `Path`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var path = new mupdf.Path();
@@ -35,8 +33,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var rect = path.getBounds(1.0, mupdf.Matrix.identity);
@@ -50,8 +46,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :arg x: `number`. X coordinate.
     :arg y: `number`. Y coordinate.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         path.moveTo(10, 10);
@@ -63,8 +57,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
 
     :arg x: `number`. X coordinate.
     :arg y: `number`. Y coordinate.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -82,8 +74,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :arg x3: `number`. X3 coordinate.
     :arg y3: `number`. Y3 coordinate.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         path.curveTo(0, 0, 10, 10, 100, 100);
@@ -97,8 +87,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :arg cy: `number`. CY coordinate.
     :arg ex: `number`. EX coordinate.
     :arg ey: `number`. EY coordinate.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -114,8 +102,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :arg ex: `number`. EX coordinate.
     :arg ey: `number`. EY coordinate.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         path.curveToY(0, 0, 100, 100);
@@ -124,8 +110,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
 .. method:: closePath()
 
     Close the path by drawing a line to the last :meth:`moveTo`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -142,8 +126,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :arg y2: `number`. Y2 coordinate.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         path.rect(0,0,100,100);
@@ -156,8 +138,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
     :arg matrix: :ref:`Matrix <Glossary_Matrix>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         path.transform(mupdf.Matrix.scale(2,2));
@@ -167,8 +147,6 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
 .. method:: walk(walker: PathWalker)
 
     :arg walker: `PathWalker`. Function with protocol methods, see example below for details.
-
-    |example_tag|
 
     .. code-block:: javascript
 

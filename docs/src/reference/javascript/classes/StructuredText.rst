@@ -20,8 +20,6 @@ instance use :meth:`toStructuredText`.
     :arg needle: `string`.
     :return: `Quad[][]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var result = sText.search("Hello World!");
@@ -39,8 +37,6 @@ instance use :meth:`toStructuredText`.
 
     :return: `Quad[]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var result = sText.highlight([100,100], [200,100]);
@@ -57,8 +53,6 @@ instance use :meth:`toStructuredText`.
     :return: `string`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var result = sText.copy([100,100], [200,100]);
@@ -74,8 +68,6 @@ instance use :meth:`toStructuredText`.
     For each text block walk over its lines of text, and for each line each
     of its characters. For each block, line or character the walker will
     have a method called.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -114,8 +106,6 @@ instance use :meth:`toStructuredText`.
     :arg scale: `number`. Default: `1`. Multiply all the coordinates by this factor to get the coordinates at another resolution. The structured text has all coordinates in points (72 DPI), however you may want to use the coordinates in the `StructuredText` data at another resolution.
 
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

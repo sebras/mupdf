@@ -37,8 +37,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.fillPath(path, false, mupdf.Matrix.identity, mupdf.ColorSpace.DeviceRGB, [1,0,0], true);
@@ -54,8 +52,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg colorspace: The :doc:`ColorSpace`.
     :arg color: :ref:`Color <Glossary_Colors>`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -78,8 +74,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.clipPath(path, true, mupdf.Matrix.identity);
@@ -94,8 +88,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg path: :doc:`Path` object.
     :arg stroke: :doc:`StrokeState` object.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -115,8 +107,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg color: :ref:`Color <Glossary_Colors>`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.fillText(text, mupdf.Matrix.identity, mupdf.ColorSpace.DeviceRGB, [1,0,0], 1);
@@ -132,8 +122,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg colorspace: The :doc:`ColorSpace`.
     :arg color: :ref:`Color <Glossary_Colors>`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -151,8 +139,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg text: :doc:`Text` object.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.clipText(text, mupdf.Matrix.identity);
@@ -167,8 +153,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg stroke: `StrokeState` object.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.clipStrokeText(text, {dashes:[5,10], lineWidth:3, lineCap:'Round'},  mupdf.Matrix.identity);
@@ -182,8 +166,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 
     :arg text: :doc:`Text` object.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -205,8 +187,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.fillShade(shade, mupdf.Matrix.identity, true, {overPrinting:true});
@@ -222,8 +202,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -243,8 +221,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg alpha: `number`. The :ref:`alpha <Glossary_Alpha>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.fillImageMask(image, mupdf.Matrix.identity, mupdf.ColorSpace.DeviceRGB, [0,1,0], true);
@@ -260,8 +236,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg ctm: :ref:`Matrix <Glossary_Matrix>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.clipImageMask(image, mupdf.Matrix.identity);
@@ -270,8 +244,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 .. method:: popClip()
 
     Pop the clip mask installed by the last clipping operation.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -289,8 +261,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg color: :ref:`Color <Glossary_Colors>`.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.beginMask([0,0,100,100], true, mupdf.ColorSpace.DeviceRGB, [1,0,1]);
@@ -300,8 +270,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 .. method:: endMask()
 
     Ends the mask.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -327,8 +295,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
        :scale: 50%
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.beginGroup([0,0,100,100], mupdf.ColorSpace.DeviceRGB, true, true, "Multiply", 0.5);
@@ -338,8 +304,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 .. method:: endGroup()
 
     Ends the blending group.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -358,8 +322,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
     :arg id: `number`. The purpose of `id` is to allow for efficient caching of rendered tiles. If `id` is `0`, then no caching is performed. If it is non-zero, then it assumed to uniquely identify this tile.
 
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.beginTile([0,0,100,100], [100,100,200,200], 10, 10, mupdf.Matrix.identity, 0);
@@ -368,8 +330,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 .. method:: endTile()
 
     Ends the tiling pattern.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -382,8 +342,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 
     :arg name: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         device.beginLayer("my tag");
@@ -392,8 +350,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 .. method:: endLayer()
 
     End a marked-content layer.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -404,8 +360,6 @@ The methods that clip graphics must be balanced with a corresponding `popClip`.
 
     Tell the device that we are done, and flush any pending output. Ensure that no items are left on the stack before closing.
 
-
-    |example_tag|
 
     .. code-block:: javascript
 

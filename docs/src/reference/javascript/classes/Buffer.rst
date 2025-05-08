@@ -19,8 +19,6 @@ Buffer
 
     :return: `Buffer`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var buffer = new mupdf.Buffer();
@@ -41,8 +39,6 @@ Buffer
     :arg data: `ArrayBuffer` | `Uint8Array`.
 
     :return: `Buffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -80,8 +76,6 @@ Buffer
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var length = buffer.getLength();
@@ -92,8 +86,6 @@ Buffer
     Append a single byte to the end of the buffer.
 
     :arg byte: `number`. The byte value. Only the least significant 8 bits of the value are appended to the buffer.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -106,8 +98,6 @@ Buffer
 
     :arg at: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         buffer.readByte(0);
@@ -119,8 +109,6 @@ Buffer
 
     :arg str: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         buffer.write("hello world");
@@ -130,8 +118,6 @@ Buffer
     Append string to the end of the buffer ending with a newline.
 
     :arg str: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -147,8 +133,6 @@ Buffer
 
     :arg data: `Buffer` | `ArrayBuffer` | `Uint8Array` | `string`. Data buffer.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         buffer.writeBuffer(anotherBuffer);
@@ -163,8 +147,6 @@ Buffer
 
     :return: `Buffer`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var buffer = new mupdf.Buffer();
@@ -178,8 +160,6 @@ Buffer
 
     :return: `Uint8Array`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var arr = buffer.asUint8Array();
@@ -190,8 +170,6 @@ Buffer
     Returns the buffer as a `string`.
 
     :return: `string`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

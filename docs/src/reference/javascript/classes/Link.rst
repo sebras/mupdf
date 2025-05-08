@@ -13,8 +13,6 @@ Link
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var rect = link.getBounds();
@@ -32,8 +30,6 @@ Link
 
     :return: `string`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var uri = link.getURI();
@@ -50,8 +46,6 @@ Link
     Returns a boolean indicating if the link is external or not. If the link URI has a valid scheme followed by `:` (e.g. `https://example.com`, `mailto:test@example.com`) then it considered to be external.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

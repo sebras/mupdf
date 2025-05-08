@@ -25,8 +25,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `Pixmap`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var pixmap = new mupdf.Pixmap(mupdf.ColorSpace.DeviceRGB, [0,0,100,100], true);
@@ -42,8 +40,6 @@ so that they can easily be used to represent tiles of a page.
 
     :arg value: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pixmap.clear(255);
@@ -55,8 +51,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: :ref:`Rect <Glossary_Rectangles>`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var rect = pixmap.getBounds();
@@ -66,8 +60,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `number`. The width value.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var w = pixmap.getWidth();
@@ -75,8 +67,6 @@ so that they can easily be used to represent tiles of a page.
 .. method:: getHeight()
 
     :return: `number`. The height value.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -88,8 +78,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `number`. Number of color components.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var num = pixmap.getNumberOfComponents();
@@ -99,8 +87,6 @@ so that they can easily be used to represent tiles of a page.
     *True* if alpha channel is present.
 
     :return: `boolean`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -112,8 +98,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var stride = pixmap.getStride();
@@ -123,8 +107,6 @@ so that they can easily be used to represent tiles of a page.
     Returns the `ColorSpace` for the `Pixmap`.
 
     :return: `ColorSpace`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -138,8 +120,6 @@ so that they can easily be used to represent tiles of a page.
     :arg x: `number`. X resolution in dots per inch.
     :arg y: `number`. Y resolution in dots per inch.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pixmap.setResolution(300, 300);
@@ -150,8 +130,6 @@ so that they can easily be used to represent tiles of a page.
     Returns the `x` resolution for the `Pixmap`.
 
     :return: `number`. Resolution in dots per inch.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -164,8 +142,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `number`. Resolution in dots per inch.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var yRes = pixmap.getYResolution();
@@ -174,8 +150,6 @@ so that they can easily be used to represent tiles of a page.
 .. method:: invert()
 
     Invert all pixels. All components are processed, except alpha which is unchanged.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -186,8 +160,6 @@ so that they can easily be used to represent tiles of a page.
     Transform all pixels so that luminance of each pixel is inverted,
     and the chrominance remains as unchanged as possible.
     All components are processed, except alpha which is unchanged.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -202,8 +174,6 @@ so that they can easily be used to represent tiles of a page.
 
     :arg p: `number`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         pixmap.gamma(3.5);
@@ -215,8 +185,6 @@ so that they can easily be used to represent tiles of a page.
 
     :arg black: `number` | :ref:`Color <Glossary_Color_Type>`.
     :arg white: `number` | :ref:`Color <Glossary_Color_Type>`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -233,8 +201,6 @@ so that they can easily be used to represent tiles of a page.
     :arg height: `number`.
 
     :return: `Pixmap`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -262,8 +228,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `[...]`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var pixels = pixmap.getPixels();
@@ -274,8 +238,6 @@ so that they can easily be used to represent tiles of a page.
     Returns a buffer of the `Pixmap` as a :title:`PNG`.
 
     :return: `Buffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -289,8 +251,6 @@ so that they can easily be used to represent tiles of a page.
 
     :return: `Buffer`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var buffer = pixmap.asPSD();
@@ -301,8 +261,6 @@ so that they can easily be used to represent tiles of a page.
     Returns a buffer of the `Pixmap` as a :title:`PAM`.
 
     :return: `Buffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 
@@ -319,8 +277,6 @@ so that they can easily be used to represent tiles of a page.
     :arg invert_cmyk: `boolean`.
 
     :return: `Buffer`.
-
-    |example_tag|
 
     .. code-block:: javascript
 

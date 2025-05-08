@@ -19,8 +19,6 @@ DocumentWriter
     :arg options: `string`. The options as key-value pairs.
     :return: `DocumentWriter`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var writer = new mupdf.DocumentWriter(buffer, "PDF", "");
@@ -37,8 +35,6 @@ DocumentWriter
 
     :return: `Device`.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         var device = writer.beginPage([0,0,100,100]);
@@ -48,8 +44,6 @@ DocumentWriter
 
     Finish the page rendering.
 
-    |example_tag|
-
     .. code-block:: javascript
 
         writer.endPage();
@@ -58,8 +52,6 @@ DocumentWriter
 .. method:: close()
 
     Finish the document and flush any pending output.
-
-    |example_tag|
 
     .. code-block:: javascript
 
