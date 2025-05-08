@@ -5,7 +5,7 @@ DisplayListDevice
 ===================
 
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: DisplayListDevice(displayList:DisplayList)
 

@@ -10,7 +10,7 @@ Widgets refer to components which make up form items such as buttons, text input
 To get the widgets on a page see: :meth:`getWidgets()`.
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 
 .. method:: getFieldType()

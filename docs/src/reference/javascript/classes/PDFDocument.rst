@@ -19,7 +19,7 @@ PDFDocument
         let document = mupdf.PDFDocument.openDocument(fs.readFileSync("test.pdf"))
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: loadPage(pno: number)
 

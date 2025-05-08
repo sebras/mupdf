@@ -8,8 +8,7 @@ Buffer
 `Buffer` objects are used for working with binary data. They can be used much like arrays, but are much more efficient since they only store bytes.
 
 
-|constructor_tag|
-
+|constructors_tag|
 
 .. js:class:: Buffer()
 
@@ -45,7 +44,7 @@ Buffer
         let buffer = new mupdf.Buffer(fs.readFileSync("test.pdf"))
 
 
-|instance_props_tag|
+|instance_properties_tag|
 
 .. js:attribute:: length
 
@@ -68,7 +67,7 @@ Buffer
         var byte = buffer[0];
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. js:method:: getLength()
 

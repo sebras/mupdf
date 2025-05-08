@@ -99,11 +99,15 @@ exclude_patterns = [
 ]
 
 rst_prolog = """
-.. |instance_props| raw:: html
+.. |constructors_tag| raw:: html
 
-   <span class="instance_props_tag">Instance properties</span>
+   <span class="constructors_tag">Constructors</span>
 
-.. |instance_methods| raw:: html
+.. |instance_properties_tag| raw:: html
+
+   <span class="instance_properties_tag">Instance properties</span>
+
+.. |instance_methods_tag| raw:: html
 
    <span class="instance_methods_tag">Instance methods</span>
 

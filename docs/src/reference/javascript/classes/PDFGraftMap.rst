@@ -6,7 +6,7 @@ PDFGraftMap
 
 See :meth:`newGraftMap` on the :doc:`PDFDocument` class to create a graft map.
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: graftObject(obj: PDFObject)
 

@@ -10,7 +10,7 @@ An outline iterator can be used to walk over all the items in an :title:`Outline
 
     In the context of a :title:`PDF` file, the document's :title:`Outline` is also known as :title:`Table of Contents` or :title:`Bookmarks`.
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: item()
 

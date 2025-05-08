@@ -7,7 +7,7 @@ DrawDevice
 The `DrawDevice` can be used to render to a :doc:`Pixmap`; either by :ref:`running a PDFPage <PDFPage_run>` with it or by calling its methods directly.
 
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: DrawDevice(matrix: Matrix, pixmap: Pixmap)
 

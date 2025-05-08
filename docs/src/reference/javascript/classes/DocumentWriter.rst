@@ -6,7 +6,7 @@ DocumentWriter
 
 `DocumentWriter` objects are used to create new documents in several formats.
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: DocumentWriter(buffer: Buffer, format: string, options: string)
 
@@ -24,7 +24,7 @@ DocumentWriter
         var writer = new mupdf.DocumentWriter(buffer, "PDF", "");
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 
 .. method:: beginPage(mediabox: Rect)

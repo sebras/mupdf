@@ -24,7 +24,7 @@ ColorSpace
 
 **Methods**
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: ColorSpace(from: Buffer | ArrayBuffer | Uint8Array | string, name: string)
 
@@ -41,7 +41,7 @@ ColorSpace
 
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 
 .. method:: getNumberOfComponents()

@@ -9,7 +9,7 @@ grouped into blocks, lines and spans. To obtain a `StructuredText`
 instance use :meth:`toStructuredText`.
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: search(needle:string)
 

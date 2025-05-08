@@ -6,7 +6,7 @@ Font
 
 `Font` objects can be created from :title:`TrueType`, :title:`OpenType`, :title:`Type1` or :title:`CFF` fonts. In :title:`PDF` there are also special :title:`Type3` fonts.
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: Font(ref: string)
 
@@ -56,7 +56,7 @@ Font
         let font = new mupdf.Font("Freight Sans", fontBuffer);
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 
 .. method:: getName()

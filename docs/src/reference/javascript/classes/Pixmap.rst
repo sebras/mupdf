@@ -12,7 +12,7 @@ with the transparency as the last component.
 A `Pixmap` also has a location (x, y) in addition to its size;
 so that they can easily be used to represent tiles of a page.
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: Pixmap(colorspace: ColorSpace, bbox?: Rect, alpha: boolean = false)
 
@@ -31,7 +31,7 @@ so that they can easily be used to represent tiles of a page.
 
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 
 .. method:: clear(value?: number)

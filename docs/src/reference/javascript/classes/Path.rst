@@ -6,7 +6,7 @@ Path
 
 A `Path` object represents vector graphics as drawn by a pen. A path can be either stroked or filled, or used as a clip mask.
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: Path()
 
@@ -21,7 +21,7 @@ A `Path` object represents vector graphics as drawn by a pen. A path can be eith
 
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: getBounds(strokeState: StrokeState, transform: Matrix)
 

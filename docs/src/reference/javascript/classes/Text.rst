@@ -9,7 +9,7 @@ Text
 A `Text` object contains text. See the :meth:`fillText` method on :doc:`Device` for more.
 
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: Text()
 
@@ -22,7 +22,7 @@ A `Text` object contains text. See the :meth:`fillText` method on :doc:`Device` 
         var text = new mupdf.Text();
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: getBounds(strokeState: StrokeState, transform: Matrix)
 

@@ -8,7 +8,7 @@ DisplayList
 A display list records all the device calls for playback later. If you want to run a page through several devices, or run it multiple times for any other reason, recording the page to a display list and replaying the display list may be a performance gain since then you can avoid reinterpreting the page each time. Be aware though, that a display list will keep all the graphics required in memory, so will increase the amount of memory required.
 
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: DisplayList(mediabox:Rect)
 
@@ -25,7 +25,7 @@ A display list records all the device calls for playback later. If you want to r
 
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 
 .. method:: run(device: Device, matrix: Matrix)

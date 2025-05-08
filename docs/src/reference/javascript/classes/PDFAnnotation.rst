@@ -11,7 +11,7 @@ Additionally redaction annotations can be applied to a :doc:`PDFPage`, destructi
 To get the annotations on a page see: :meth:`getAnnotations`, to create an annotation see: :meth:`createAnnotation`.
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. _Classes_PDFAnnotation_getBounds:
 

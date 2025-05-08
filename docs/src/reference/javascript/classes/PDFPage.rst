@@ -5,7 +5,7 @@ PDFPage
 ===================
 
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: doc.loadPage(pno: number)
 
@@ -20,7 +20,7 @@ PDFPage
         let page = doc.loadPage(0); // returns the first page of the document
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: getBounds()
 

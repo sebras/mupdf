@@ -6,7 +6,7 @@ StrokeState
 
 A `StrokeState` object is used to define stroke styles.
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: StrokeState()
 
@@ -19,7 +19,7 @@ A `StrokeState` object is used to define stroke styles.
         var strokeState = new mupdf.StrokeState();
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: setLineCap(style:number | string)
 

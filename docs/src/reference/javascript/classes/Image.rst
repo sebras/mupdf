@@ -4,7 +4,7 @@
 Image
 ===================
 
-|constructor_tag|
+|constructors_tag|
 
 .. method:: Image(data: Buffer | ArrayBuffer | Uint8Array | string)
 
@@ -19,7 +19,7 @@ Image
         let image = new mupdf.Image(fs.readFileSync("logo.png"))
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: getWidth()
 

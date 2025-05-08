@@ -19,7 +19,7 @@ All functions that take `PDFObjects`, do automatic translation between
 `length` Length of the `PDFObject`.
 
 
-|instance_method_tag|
+|instance_methods_tag|
 
 .. method:: get(...path: PDFObjectPath)
 
