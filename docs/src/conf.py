@@ -29,6 +29,17 @@ else:
 
 extensions.append("sphinx.ext.graphviz")
 
+# Enable myst-parser extensions for markdown files
+myst_enable_extensions = ["substitution", "fieldlist"]
+
+myst_substitutions = {
+	"constructors": "<span class='constructors_tag'>Constructors</span>",
+	"instanceproperties": "<span class='instance_properties_tag'>Instance properties</span>",
+	"instancemethods": "<span class='instance_methods_tag'>Instance methods</span>",
+	"onlymutoolrun": "<span class='mutool_tag'>mutool run only</span>",
+	"onlymupdfjs": "<span class='mupdfjs_tag'>mupdf.js only</span>"
+}
+
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ["_templates"]
 

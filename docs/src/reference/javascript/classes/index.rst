@@ -6,6 +6,7 @@ Classes
 	:maxdepth: 1
 
 	Buffer
+	Buffer2
 	ColorSpace
 	Device
 	DisplayList
