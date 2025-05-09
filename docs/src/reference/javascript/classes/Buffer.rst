@@ -13,11 +13,9 @@ Buffer
 
 .. js:class:: Buffer()
 
-    *Constructor method*.
+    Creates a new empty buffer.
 
-    Create a new empty buffer.
-
-    :return: `Buffer`.
+    :rtype: `Buffer`.
 
     .. code-block:: javascript
 
@@ -25,20 +23,20 @@ Buffer
 
 .. js:class:: Buffer(data: string)
 
-    New Buffer initialized with string contents as UTF-8.
+    Creates a new Buffer initialized with string contents as UTF-8.
 
     :arg data: `string`.
 
-    :return: `Buffer`.
+    :rtype: `Buffer`.
 
 
 .. js:class:: Buffer(data: ArrayBuffer | Uint8Array)
 
-    New Buffer initialized with typed array contents.
+    Creates a new Buffer initialized with typed array contents.
 
     :arg data: `ArrayBuffer` | `Uint8Array`.
 
-    :return: `Buffer`.
+    :rtype: `Buffer`.
 
     .. code-block:: javascript
 
