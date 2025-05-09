@@ -58,9 +58,9 @@ cite {
 
 .mutool_tag { background-color: #2ab57c; }
 .wasm_tag { background-color: #2c5cbd; }
-.constructors_tag { background-color: #fbff68; }
-.instance_properties_tag { background-color: #a5a5b5; }
-.instance_methods_tag { background-color: #00cc11; }
+.constructors_tag { background-color: #ccbe44; }
+.instance_properties_tag { background-color: #046172; }
+.instance_methods_tag { background-color: #21632c; }
 
 /* license disclaimer in footer */
 .footer-disclaimer {
