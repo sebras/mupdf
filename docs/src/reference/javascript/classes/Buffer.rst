@@ -9,6 +9,7 @@ Buffer
 
 
 |constructors_tag|
+------------------
 
 .. js:class:: Buffer()
 
@@ -45,6 +46,7 @@ Buffer
 
 
 |instance_properties_tag|
+-------------------------
 
 .. js:attribute:: length
 
@@ -68,6 +70,7 @@ Buffer
 
 
 |instance_methods_tag|
+----------------------
 
 .. js:method:: getLength()
 

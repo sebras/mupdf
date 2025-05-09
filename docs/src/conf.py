@@ -111,6 +111,30 @@ rst_prolog = """
 
    <span class="instance_methods_tag">Instance methods</span>
 
+.. |cnstr_pre| raw:: html
+
+   <span class="constructors_tag">
+
+.. |cnstr_post| raw:: html
+
+   </span>
+
+.. |inst_prop_pre| raw:: html
+
+   <span class="instance_props_tag">
+
+.. |inst_prop_post| raw:: html
+
+   </span>
+
+.. |inst_meth_pre| raw:: html
+
+   <span class="instance_methods_tag">
+
+.. |inst_meth_post| raw:: html
+
+   </span>
+
 .. |mutool_tag| raw:: html
 
    <span class="mutool_tag">mutool only</span>
