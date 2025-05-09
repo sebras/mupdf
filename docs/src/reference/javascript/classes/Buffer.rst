@@ -49,6 +49,28 @@ Buffer
         let buffer = new mupdf.Buffer(fs.readFileSync("test.pdf"))
 
 
+|instance_props_tag|
+
+.. js:attribute:: length
+
+    |mutool_tag|
+
+    The number of bytes in the buffer. `Read-only`.
+
+
+.. js:attribute:: [n]
+
+    |mutool_tag|
+
+    Read/write the byte at index 'n'. Will throw exceptions on out of bounds accesses.
+
+
+    |example_tag|
+
+    .. code-block:: javascript
+
+        var byte = buffer[0];
+
 
 |instance_method_tag|
 
